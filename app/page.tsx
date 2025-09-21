@@ -65,7 +65,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Call to Action */}
+      {/* call */}
       <section id="signup" className="bg-white py-20">
         <div className="max-w-2xl mx-auto text-center">
           <h3 className="text-3xl font-bold text-indigo-600">
