@@ -13,7 +13,7 @@ A modern web application for posting and browsing job listings, built with Next.
 
 - [Next.js](https://nextjs.org/)
 - [React](https://react.dev/)
-- [TailwindCSS] (https://tailwindcss.com/)
+- [TailwindCSS](https://tailwindcss.com/)
 - [Prisma](https://www.prisma.io/)
 
 ## Getting Started
