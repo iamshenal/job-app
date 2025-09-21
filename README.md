@@ -1,4 +1,4 @@
-# Job Posting Website
+# KickShift
 
 A modern web application for posting and browsing job listings, built with Next.js.
 
